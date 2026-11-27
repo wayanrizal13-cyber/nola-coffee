@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#efe5d5">
+<meta name="description" content="NOLA Coffee — Good Coffee, Good Mood. A place to pause, sip & connect. Bantiran, Pupuan, Tabanan, Bali.">
+<title>NOLA COFFEE — Good Coffee • Good Mood</title>
+<style>
+:root{--cream:#efe5d5;--paper:#faf7f1;--brown:#493322;--mid:#76583f;--line:#ddcfbc;--white:#fffdf9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--brown);font-family:Arial,Helvetica,sans-serif;line-height:1.55}
+a{color:inherit;text-decoration:none}.wrap{width:min(1080px,92%);margin:auto}
+header{background:var(--cream);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}
+.nav{min-height:68px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-weight:900;letter-spacing:.22em;font-size:18px}.brand small{display:block;font-size:9px;letter-spacing:.18em;color:var(--mid);font-weight:700}
+nav{display:flex;gap:22px;font-size:13px;font-weight:700;color:var(--mid)}nav a:hover{color:var(--brown)}
+.hero{background:var(--cream);padding:76px 0 86px;text-align:center}
+.kicker{font-size:11px;letter-spacing:.25em;font-weight:800;color:var(--mid)}
+h1{font-size:clamp(48px,10vw,92px);line-height:1;margin:18px 0 10px;letter-spacing:.12em;font-weight:900}
+.hero p{color:var(--mid);margin:0 0 27px;font-size:16px}
+.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 21px;border-radius:999px;background:var(--brown);color:#fffaf2;font-weight:700;font-size:13px;border:1px solid var(--brown);transition:.2s}
+.btn:hover{transform:translateY(-2px);opacity:.9}.btn.alt{background:transparent;color:var(--brown)}
+section{padding:62px 0}.section-head{text-align:center;margin-bottom:30px}.eyebrow{font-size:10px;letter-spacing:.22em;color:var(--mid);font-weight:800}.section-head h2{font-size:30px;margin:7px 0 5px}.section-head p{margin:0;color:#826d58;font-size:14px}
+.menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:17px}
+.menu-card{background:var(--white);border:1px solid var(--line);border-radius:17px;padding:20px 21px;box-shadow:0 5px 18px #49332208}
+.menu-card h3{margin:0 0 13px;font-size:15px;letter-spacing:.08em;text-transform:uppercase;border-bottom:1px solid var(--line);padding-bottom:12px}
+.item{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:9px 0;border-bottom:1px dashed #e8dfd2;font-size:13px}
+.item:last-child{border:0;padding-bottom:0}.item strong{white-space:nowrap;font-size:12px;color:var(--mid)}
+.sizes{display:block;color:#a18b74;font-size:10px;font-weight:400;margin-top:2px}
+.note{text-align:center;color:#8b7966;font-size:11px;margin-top:19px}
+.about{background:#f0e8dc}.about-inner{max-width:700px;margin:auto;text-align:center}.about h2{font-size:28px;margin:8px 0}.about p{color:#765f49}
+.visit-card{background:var(--brown);color:#fff8ed;border-radius:20px;padding:30px;text-align:center}
+.visit-card p{color:#e0d0bd;font-size:14px}.visit-links{display:flex;justify-content:center;gap:11px;flex-wrap:wrap;margin-top:20px}
+.visit-links .btn{background:var(--cream);color:var(--brown);border-color:var(--cream)}.visit-links .btn.alt{background:transparent;color:#fff8ed;border-color:#cdbba5}
+footer{padding:25px 0;text-align:center;color:#8b7966;font-size:11px}
+.float{position:fixed;right:17px;bottom:17px;background:#236b48;color:white;padding:13px 18px;border-radius:999px;font-weight:800;font-size:13px;box-shadow:0 5px 20px #0002;z-index:20}
+@media(max-width:650px){nav{gap:12px;font-size:11px}.nav{min-height:60px}.brand{font-size:15px}.hero{padding:62px 0 70px}.menu-grid{grid-template-columns:1fr}section{padding:48px 0}.menu-card{padding:18px}.section-head h2{font-size:26px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#home">NOLA.<small>COFFEE • BANTIRAN</small></a>
+  <nav><a href="#menu">MENU</a><a href="#about">ABOUT</a><a href="#visit">LOCATION</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home">
+  <div class="wrap">
+    <div class="kicker">GOOD COFFEE • GOOD MOOD</div>
+    <h1>NOLA.</h1>
+    <div style="font-weight:800;letter-spacing:.42em;margin:0 0 13px 7px">C O F F E E</div>
+    <p>A place to pause, sip &amp; connect. ☕</p>
+    <div class="actions">
+      <a class="btn" href="#menu">Lihat Menu</a>
+      <a class="btn alt" href="https://wa.me/62895320690616?text=Halo%20NOLA%20Coffee%2C%20saya%20ingin%20pesan." target="_blank" rel="noopener">Pesan via WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section id="menu">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">MADE WITH CARE</div><h2>Our Menu</h2><p>Pilih teman terbaik untuk waktu santaimu.</p></div>
+    <div class="menu-grid">
+      <article class="menu-card"><h3>☕ Coffee Series <span class="sizes">12 OZ / 16 OZ</span></h3>
+        <div class="item"><span>Americano</span><strong>13K / 16K</strong></div>
+        <div class="item"><span>Kopi Susu Original</span><strong>15K / 18K</strong></div>
+        <div class="item"><span>Kopi Susu Gula Aren</span><strong>16K / 19K</strong></div>
+        <div class="item"><span>Kopi Vanilla</span><strong>16K / 19K</strong></div>
+        <div class="item"><span>Kopi Caramel</span><strong>16K / 19K</strong></div>
+        <div class="item"><span>Kopi Butterscotch</span><strong>18K / 21K</strong></div>
+      </article>
+      <article class="menu-card"><h3>🍫 Non Coffee Series <span class="sizes">12 OZ / 16 OZ</span></h3>
+        <div class="item"><span>Chocolate Original</span><strong>12K / 15K</strong></div>
+        <div class="item"><span>Chocolate Creamy</span><strong>14K / 17K</strong></div>
+        <div class="item"><span>Chocolate Vanilla</span><strong>14K / 17K</strong></div>
+        <div class="item"><span>Chocolate Caramel</span><strong>14K / 17K</strong></div>
+        <div class="item"><span>Choco Butterscotch</span><strong>14K / 17K</strong></div>
+        <div class="item"><span>Matcha Latte</span><strong>14K / 17K</strong></div>
+        <div class="item"><span>Matcha Vanilla</span><strong>14K / 17K</strong></div>
+        <div class="item"><span>Matcha Caramel</span><strong>14K / 17K</strong></div>
+      </article>
+      <article class="menu-card"><h3>🫖 Manual Brew <span class="sizes">Seduhan</span></h3>
+        <div class="item"><span>Vietnam Drip</span><strong>15K</strong></div>
+        <div class="item"><span>V60 Pour Over</span><strong>18K</strong></div>
+      </article>
+      <article class="menu-card"><h3>🥛 Fresh Milk Series <span class="sizes">12 OZ / 16 OZ</span></h3>
+        <div class="item"><span>Vanilla Fresh Milk</span><strong>12K / 15K</strong></div>
+        <div class="item"><span>Caramel Fresh Milk</span><strong>12K / 15K</strong></div>
+        <div class="item"><span>Hazelnut Fresh Milk</span><strong>13K / 16K</strong></div>
+        <div class="item"><span>Butterscotch Milk</span><strong>14K / 17K</strong></div>
+      </article>
+      <article class="menu-card"><h3>🧋 Milk Tea Series <span class="sizes">12 OZ / 16 OZ</span></h3>
+        <div class="item"><span>Vanilla Milk Tea</span><strong>12K / 15K</strong></div>
+        <div class="item"><span>Caramel Milk Tea</span><strong>12K / 15K</strong></div>
+        <div class="item"><span>Hazelnut Milk Tea</span><strong>13K / 16K</strong></div>
+      </article>
+      <article class="menu-card"><h3>🍵 Tea Series <span class="sizes">12 OZ / 16 OZ</span></h3>
+        <div class="item"><span>Es Teh Manis</span><strong>5K / 7K</strong></div>
+        <div class="item"><span>Teh Original</span><strong>5K / 7K</strong></div>
+        <div class="item"><span>Teh Susu</span><strong>9K / 12K</strong></div>
+        <div class="item"><span>Teh Susu Gula Aren</span><strong>10K / 13K</strong></div>
+      </article>
+    </div>
+    <div class="note">Harga dalam ribuan rupiah. Menu dan harga dapat berubah sewaktu-waktu.</div>
+  </div>
+</section>
+
+<section class="about" id="about"><div class="wrap about-inner">
+  <div class="eyebrow">A LITTLE ABOUT US</div><h2>A place to pause, sip &amp; connect.</h2>
+  <p>NOLA Coffee adalah tempat singgah untuk menikmati kopi, suasana, dan obrolan sederhana. Mampir sebentar, nikmati harimu.</p>
+</div></section>
+
+<section id="visit"><div class="wrap"><div class="visit-card">
+  <div class="eyebrow" style="color:#d8c3a9">COME SAY HELLO</div>
+  <h2 style="font-size:29px;margin:8px 0">Visit NOLA Coffee</h2>
+  <p>Bantiran, Pupuan, Tabanan, Bali</p>
+  <div class="visit-links">
+    <a class="btn" href="https://wa.me/62895320690616?text=Halo%20NOLA%20Coffee%2C%20saya%20ingin%20bertanya." target="_blank" rel="noopener">WhatsApp</a>
+    <a class="btn" href="https://maps.app.goo.gl/RjWpiRjb3DXfkQQt9?g_st=ic" target="_blank" rel="noopener">Google Maps</a>
+    <a class="btn alt" href="https://www.instagram.com/nola._coffee?avpt=emNlMTdrY3hvNHhi" target="_blank" rel="noopener">Instagram</a>
+  </div>
+</div></div></section>
+</main>
+<footer>© <span id="year"></span> NOLA COFFEE · GOOD COFFEE • GOOD MOOD</footer>
+<a class="float" href="https://wa.me/62895320690616?text=Halo%20NOLA%20Coffee%2C%20saya%20ingin%20pesan." target="_blank" rel="noopener">WhatsApp ↗</a>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body></html>
